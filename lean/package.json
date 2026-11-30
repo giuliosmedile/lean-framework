@@ -15,7 +15,6 @@
   "type": "commonjs",
   "main": "tools/installer/lean-cli.js",
   "bin": {
-    "lean": "tools/installer/lean-cli.js",
     "lean-method": "tools/installer/lean-cli.js"
   },
   "files": ["tools/installer", "src", "skills", "README.md", "COMPARISON.md"],
